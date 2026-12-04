@@ -1,0 +1,6 @@
+name: lamuella
+description: Celestial Uprising's Immutable Operating System
+base-image: ghcr.io/celestial-uprising/lamuella
+image-version: latest
+modules:
+  - type: signing
