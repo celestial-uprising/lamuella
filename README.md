@@ -72,3 +72,9 @@
 ## *The only zone on Ursa Minor Beta where it is always early evening, built exclusively for nightclubs.*
 
 ## *Celestial-Uprising is proudly built for all, by lesbidoodles and their coven of magical rabbits*
+
+## *Acknowledgements*
+
+To my wife: the love of my life- my savior and queen; who has provided all the carrots, hay, and cabbage a bunny could fit in her shnozz.
+
+*Thank you, Ma'am!*
