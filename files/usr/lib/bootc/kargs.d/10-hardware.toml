@@ -1,0 +1,9 @@
+kargs = [
+    "split_lock_detect=off",
+    "transparent_hugepage=always",
+    "kvm.ignore_msrs=1",
+    "amdgpu.ppfeaturemask=0xffffffff",
+    "amdgpu.sg_display=0",
+    "pcie_aspm=off",
+    "zfs.zfs_arc_max=21474836480"
+]

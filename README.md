@@ -24,28 +24,20 @@
     - -l:libamdlibm.a
     - -fPIC
 
-*Static Linking Policy:*
-- *The general long-term build goal is static linking of all non-GCC dependencies*
-- *Dynamic linking against the GCC/glibc runtime is fine as GCC runtimes are guaranteed:*
-    - libc.so.6
-    - libm.so.6
-    - libgcc_s.so.1
-    - libstdc++.so.6
-*Dynamic linking is intended to be reserved for efficiency related to the core OS:*:
-    - binaries should require as few runtime dependencies as possible
-    - this project does not have binary size as a goal; however any useless bloat is unwanted
-    - `project: Firefly` regulary rebuilds containerfiles as processes are refined
+- *Compiler Exception Policy:*
+    - *The general build goal is of all C-language code with AMD's Optimized C Compiler (AOCCv6)*
+    - *Exceptions to this standard will be:*
+        - *very few, and reduced over time as `Project: Firefly` containerfiles & processes are refined*
+        - *made using Clang/LLVM, with aggressive opt-flags & tuned for Zen3+ platforms*
+            - Kernel 7.3.7
 
 ### OS Highlights
 - *Description*
     - This is an experimental research operating system, intended to push the functional and performant boundaries of reasonably-purchasable hardware 
-    - The Celestial Uprising team has modeled this Bootc Image Operating System on the general structure and security model of Fedora-Bootc:44
+    - The Celestial Uprising team has modeled this Bootc Image Operating System on the general structure and security model of Fedora-Bootc:45
     - Using `Project Firefly` as a Repo for this OS, we are in the process of migrating to a fully source built system
     - *FUTURE:*
-        - A kernel (with zfs & ryzenSMU built-in; and compiled by Project Firefly) is is coming very soon!!!
-            - kernel w/ zfs builds ... needs integration and testing
-            - kernel w/ zfs + ryzensmu not building successfully yet,... (get ready,...)
-        - CharismaticLlama + CharismaticWhisper will come preinstalled soon, as well
+        - Precompiled AggroLlama & AggroWhisper will come preinstalled, as well
         - PGO + BOLT on all packages after source migration has been completed
 - *Packages*
     - *Elio* | rapid & beautiful rusty file-manager 
@@ -72,3 +64,9 @@
 ## *The only zone on Ursa Minor Beta where it is always early evening, built exclusively for nightclubs.*
 
 ## *Celestial-Uprising is proudly built for all, by lesbidoodles and their coven of magical rabbits*
+
+## *Acknowledgements*
+
+To my wife: the love of my life- my savior and queen; who has provided all the carrots, hay, and cabbage a bunny could fit in her shnozz.
+
+*Thank you, Ma'am!*
